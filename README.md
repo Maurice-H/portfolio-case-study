@@ -1,11 +1,11 @@
-# 💡Portfolio: An Agentic Development Case Study
+# Portfolio Case Study: Building with AI Agents
 
 <!-- Badges -->
 
-[![QA & Deployment](https://github.com/Maurice-H/Website/actions/workflows/ci.yml/badge.svg)](https://github.com/Maurice-H/Website/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/Maurice-H/Website/blob/main/LICENSE)
-[![GitHub Issues](https://img.shields.io/github/issues/Maurice-H/Website?style=flat&logo=github&color=red)](https://github.com/Maurice-H/Website/issues)
-[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/Maurice-H/Website?style=flat&logo=github&color=blue)](https://github.com/Maurice-H/Website/pulls)
+[![QA & Deployment](https://github.com/Maurice-H/portfolio-case-study/actions/workflows/ci.yml/badge.svg)](https://github.com/Maurice-H/portfolio-case-study/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
+[![GitHub Issues](https://img.shields.io/github/issues/Maurice-H/portfolio-case-study?style=flat&logo=github&color=red)](https://github.com/Maurice-H/portfolio-case-study/issues)
+[![GitHub Pull Requests](https://img.shields.io/github/issues-pr/Maurice-H/portfolio-case-study?style=flat&logo=github&color=blue)](https://github.com/Maurice-H/portfolio-case-study/pulls)
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat&logo=vue.js&logoColor=4FC08D)](https://vuejs.org/)
@@ -15,15 +15,15 @@
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
-> _A dark, mysterious, and interactive developer portfolio themed around volumetric lighting and glassmorphism. Built as a personal first experiment in autonomous, AI-driven Spec-Driven Development (SDD)._
+> This is my **former portfolio**, not my current website. I’ve kept the Vue and WebGL demo here to show what AI agents could build from a specification and where I had to step in.
 
-[**🚀 View Live Site**](https://maurice-h.github.io/Website/)
+[**Explore the original portfolio demo**](https://maurice-h.github.io/portfolio-case-study/)
 
 ---
 
 ## 📖 About The Project
 
-This project is more than just a personal portfolio. It serves as a real-world case study, learning experience, and playground for exploring the limits of **Spec-Driven Development (SDD)** and full-scale **"Vibe Coding"** using autonomous AI agents (Gemini 3.1 Pro, Claude 4.6 Opus, Gemini 3 Flash, Google Jules).
+I used this project to test **Spec-Driven Development (SDD)** with Gemini 3.1 Pro, Claude Opus 4.6, Gemini 3 Flash, and Google Jules. The interactive portfolio gave the agents concrete challenges: rendering volumetric lighting, keeping the interface responsive, and testing both across devices.
 
 While many claim to use AI for coding, **this project was an attempt to truly build an application "autonomously" from the ground up.**
 The primary goal of this experiment was to test how far a completely hands-off, AI-driven development process can be pushed before the models break down. Instead of writing code, my initial role was restricted entirely to that of a Software Architect: writing detailed specifications via a custom OpenSpec workflow, injecting context, and enforcing strict quality gates.
@@ -171,6 +171,5 @@ I will reclaim my keyboard and move on to have some fun with new projects!
 
 If you have ideas, feedback, or found a bug, I'd love to hear from you!
 
-- **Found a Bug?** Please [open a GitHub Issue](https://github.com/Maurice-H/Website/issues/new).
-- **Have an Idea?** Check out existing [Issues](https://github.com/Maurice-H/Website/issues) or start a new one.
-- **Direct Contact:** Reach out via the `Contact Form` on the live site.
+- **Found a Bug?** Please [open a GitHub Issue](https://github.com/Maurice-H/portfolio-case-study/issues/new).
+- **Have an Idea?** Check out existing [Issues](https://github.com/Maurice-H/portfolio-case-study/issues) or start a new one.
