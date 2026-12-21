@@ -1,0 +1,17 @@
+{
+  "name": "Portfolio Case Study — Maurice H.",
+  "short_name": "Case Study",
+  "description": "A case study in AI-assisted development using Maurice H.’s former Vue and WebGL portfolio.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#020205",
+  "theme_color": "#020205",
+
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png"
+    }
+  ]
+}
