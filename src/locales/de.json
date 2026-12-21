@@ -8,7 +8,7 @@
       "architect": "ARCHITEKT",
       "creator": "GESTALTER"
     },
-    "subtitle": "[ IDENTITY_PROTOCOL_LOADED ]"
+    "subtitle": "[ Früheres Portfolio · Fallstudie ]"
   },
   "nav": {
     "aboutMe": "Über Mich",
@@ -121,8 +121,8 @@
     "copyError": "Kopieren fehlgeschlagen"
   },
   "meta": {
-    "title": "Maurice H. — Portfolio | Frontend-Entwickler",
-    "description": "Maurice H. — Frontend-Entwickler mit Fokus auf Vue.js, TypeScript und performante Web-Applikationen."
+    "title": "Portfolio-Fallstudie — Maurice H.",
+    "description": "Wie Maurice H. sein früheres Portfolio mit Vue, WebGL und KI-Agenten entwickelte."
   },
   "locale": {
     "de": "DE",

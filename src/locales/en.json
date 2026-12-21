@@ -8,7 +8,7 @@
       "architect": "ARCHITECT",
       "creator": "CREATOR"
     },
-    "subtitle": "[ IDENTITY_PROTOCOL_LOADED ]"
+    "subtitle": "[ Former portfolio · Case study ]"
   },
   "nav": {
     "aboutMe": "About Me",
@@ -121,8 +121,8 @@
     "copyError": "Failed to copy"
   },
   "meta": {
-    "title": "Maurice H. — Portfolio | Frontend Engineer",
-    "description": "Maurice H. — Frontend Engineer focused on Vue.js, TypeScript, and high-performance web applications."
+    "title": "Portfolio Case Study — Maurice H.",
+    "description": "A case study in AI-assisted development using Maurice H.’s former Vue and WebGL portfolio."
   },
   "locale": {
     "de": "DE",
